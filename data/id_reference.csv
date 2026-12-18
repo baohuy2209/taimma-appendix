@@ -1,0 +1,4 @@
+dataset,id_mean_ndcg10,seeds,split
+beauty,0.04785069873036709,"42,43,44",original
+sports,0.0261992800222625,"42,43,44",original
+toys,0.049487821313213505,"42,43,44",original

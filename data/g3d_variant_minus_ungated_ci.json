@@ -1,0 +1,27 @@
+{
+  "contrast": "non_harmful_minus_ungated",
+  "dataset": "beauty",
+  "split": "original_test",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "estimate": -0.0009354550612056025,
+  "ci_lower": -0.0014164815701306415,
+  "ci_upper": -0.0004481281026155649,
+  "users": 22363,
+  "resamples": 1000,
+  "bootstrap_seed": 42,
+  "ungated_mean": 0.055508196110674354,
+  "per_seed_difference": [
+    -0.001121506167716402,
+    -0.000855594615436836,
+    -0.0010310003442061016,
+    -0.0009432591235457326,
+    -0.00072591505512294
+  ],
+  "scope": "additional_requested_descriptive_paired_CI_not_part_of_original_Holm_family"
+}

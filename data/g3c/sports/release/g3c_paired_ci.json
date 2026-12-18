@@ -1,0 +1,30 @@
+{
+  "contrast": "shuffled_minus_authentic",
+  "dataset": "sports",
+  "model": "early_CBT_no_sd",
+  "source": "brand",
+  "estimate": -0.002986512029864115,
+  "seed_sd": 0.0012797533640062392,
+  "left_mean": 0.026260541351620842,
+  "left_sd": 0.0011935934647185143,
+  "right_mean": 0.02924705338148496,
+  "right_sd": 8.973211633667894e-05,
+  "ci_lower": -0.003824461438737336,
+  "ci_upper": -0.0021282708593667347,
+  "ci_status": "strictly_negative",
+  "excludes_zero": true,
+  "users": 35598,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "per_seed_means": {
+    "42": -0.004150648360652832,
+    "43": -0.003192706907615013,
+    "44": -0.0016161808213244983
+  },
+  "resamples": 1000,
+  "bootstrap_seed": 42,
+  "resampling_unit": "user_with_matched_seeds_averaged"
+}

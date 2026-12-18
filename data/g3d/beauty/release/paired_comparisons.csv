@@ -1,0 +1,3 @@
+split,contrast,estimate,seed_sd,ci_lower,ci_upper,ci_status,users
+test,uasf_non_harmful minus uasf_original,0.002311252668710361,0.0005427235843556653,0.0018254825778856027,0.0028380062163247256,strictly_positive,22363
+val,uasf_non_harmful minus uasf_original,0.0028867334602567583,0.000626054920121937,0.002314484728722779,0.0034192796421636537,strictly_positive,22363

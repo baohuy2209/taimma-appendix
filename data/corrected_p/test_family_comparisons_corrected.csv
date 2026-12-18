@@ -1,0 +1,11 @@
+baseline,mean_uasf,mean_baseline,mean_diff,original_raw_p,original_holm_p,exceedance_count_b,B,p_star,holm_p_star,decision_at_0_05,significant_at_0_05,b_provenance
+all_fixed,0.052261,0.055508,-0.003247,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+global_subset,0.052261,0.055508,-0.003247,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+group_subset,0.052261,0.054745,-0.002484,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+global_gate,0.052261,0.053817,-0.001555,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+unsupervised,0.052261,0.054164,-0.001902,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+softmax_null,0.052261,0.051238,0.001023,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+independent_ID,0.052261,0.048013,0.004249,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+early_no_sd,0.052261,0.055137,-0.002875,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+id_plus_meta,0.052261,0.054838,-0.002577,0.001,0.001,1,1000,0.001998001998001998,0.00999000999000999,reject_null,True,reconstructed_from_raw_p
+early_plus_meta,0.052261,0.061401,-0.00914,0.0,0.0,0,1000,0.000999000999000999,0.00999000999000999,reject_null,True,reconstructed_from_raw_p

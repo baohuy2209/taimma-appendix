@@ -1,0 +1,33 @@
+{
+  "package": "k4",
+  "dataset": "beauty",
+  "seeds": [
+    43,
+    44
+  ],
+  "historical_seed42": {
+    "comparable": true,
+    "historical_k4_path": "/home/ubuntu/projects/uasf-seqrec/runs/checkpoint2_20261106/beauty/jobs/K4/completed.json",
+    "historical_k4_val_ndcg_10": 0.05812453079508838,
+    "historical_k4_test_ndcg_10": 0.04637542149970096,
+    "historical_k4_best_epoch": 5,
+    "spec": {
+      "kind": "late",
+      "seed": 42,
+      "sources": [
+        "category",
+        "brand",
+        "title"
+      ],
+      "embedding_dim": 64,
+      "max_seq_len": 50,
+      "dropout": 0.2,
+      "source_dropout": 0.2,
+      "all_off_probability": 0.2,
+      "source_dropout_mode": "sample",
+      "freeze_id": false,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0
+    }
+  }
+}

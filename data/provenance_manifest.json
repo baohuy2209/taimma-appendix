@@ -1,0 +1,858 @@
+{
+  "g1/beauty/split_statistics.csv": {
+    "sha256": "2ce084d83b2fbd4624cdbde12b8bff83fc713e24fefbe4ef1d2c1477f521dfeb",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g1\\beauty\\split_statistics.csv"
+  },
+  "g1/sports/split_statistics.csv": {
+    "sha256": "fb73a14458b095c139f733249e88554cc23bd0e073fb8b0dac54453a4dc47bee",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g1\\sports\\split_statistics.csv"
+  },
+  "g1/toys/split_statistics.csv": {
+    "sha256": "e4fb5d8b9452f6cbf11dcbf7465165617f84c99ebc0bfed7a1e5354b32a74120",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\toys\\split_statistics.csv"
+  },
+  "g1/beauty/release/model_by_seed.csv": {
+    "sha256": "33ab35a30b61b1cb7ea8b5725b515ba6fe56b63b60592daef0e0b87a0847578c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\beauty\\release\\model_by_seed.csv"
+  },
+  "g1/beauty/release/summary.csv": {
+    "sha256": "b102a59c9f2627e5f265007092d4e2b2a95785b6e36180acf489f546865fe55c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g1\\beauty\\release\\summary.csv"
+  },
+  "g1/sports/release/model_by_seed.csv": {
+    "sha256": "73c718c26f96af598b55624bb697ba9a26c0a15b73b892ad44989c0f3be35260",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\sports\\release\\model_by_seed.csv"
+  },
+  "g1/sports/release/summary.csv": {
+    "sha256": "6d3ece9ada759b989b7f17bb837a797e8f2329d2d924ebb8ed6ba1272f2c0d52",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g1\\sports\\release\\summary.csv"
+  },
+  "g1/toys/release/model_by_seed.csv": {
+    "sha256": "a96e44a86f6af73810bda9158bc3f38c8bf7393b5df27febcd780e8ebdcc86b7",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g1\\toys\\release\\model_by_seed.csv"
+  },
+  "g1/toys/release/summary.csv": {
+    "sha256": "f94613c16abe7441c77d3a1ed54feec037624b77b731822be7c3962f032b5025",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\toys\\release\\summary.csv"
+  },
+  "g1/beauty/release/paired_contrasts.csv": {
+    "sha256": "1187c45ebee1498b180792b1295de0e6db98388a58f3fd0680a54e0575ab077b",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\beauty\\release\\paired_contrasts.csv"
+  },
+  "g1/sports/release/paired_contrasts.csv": {
+    "sha256": "eea3ee84cbb764552e751ba31e0766344283a4608ebb41920f573cf27790817f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\sports\\release\\paired_contrasts.csv"
+  },
+  "g1/toys/release/paired_contrasts.csv": {
+    "sha256": "a46c5f1b4149ed6248697c0ec2a59a244dabe79c6704e29295e8ec3cf5666cef",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g1\\toys\\release\\paired_contrasts.csv"
+  },
+  "g2/sports/release/table_g2_sports_test.csv": {
+    "sha256": "b9f3994bf8302a5e23a55b8a13019f9a36be9466c5532e80750714b1f45c26d4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\table_g2_sports_test.csv"
+  },
+  "g2/sports/release/g2_paired_comparisons.csv": {
+    "sha256": "665b035324ecbafcafed31412e26c3bf337387936a457bc0872b345287da99e4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\g2_paired_comparisons.csv"
+  },
+  "g2/sports/release/g2_family_comparisons.json": {
+    "sha256": "4f72ad426596d46d2e0128dda627e0d15949d2bac6ba77212ef4837090217c6a",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\g2_family_comparisons.json"
+  },
+  "g2/sports/release/independent_ID_42_test.csv": {
+    "sha256": "d38cbd4a65c7e2d608db4fc53c5ec726a826eba795c99d5d3ff114f40b428766",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\independent_ID_42_test.csv"
+  },
+  "g2/sports/release/independent_ID_43_test.csv": {
+    "sha256": "c17ecf3198a57857cf69b40fb7e62a867c777f4b9cb76ecad22e2147af05928c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\independent_ID_43_test.csv"
+  },
+  "g2/sports/release/independent_ID_44_test.csv": {
+    "sha256": "6674be539dadbf649f4b0b580a8abe23e878189e61c98077812913e6c574d992",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\independent_ID_44_test.csv"
+  },
+  "g2/sports/release/independent_ID_45_test.csv": {
+    "sha256": "0c10461f1e18ebf3e5cf0d05d7d4ad1c7c8a1456adf29cd277f27db123051982",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\independent_ID_45_test.csv"
+  },
+  "g2/sports/release/independent_ID_46_test.csv": {
+    "sha256": "e2c144bf602a56cfdd1668fd0c65c67f1679388761d592b3fc98d63aa241160b",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\independent_ID_46_test.csv"
+  },
+  "g2/sports/release/early_no_sd_42_test.csv": {
+    "sha256": "bfc2b729431dbcc6984df06ba68c3da9324140be83f084360c3ce1f25543984f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\early_no_sd_42_test.csv"
+  },
+  "g2/sports/release/early_no_sd_43_test.csv": {
+    "sha256": "f0493a1822ab241fb98f1dd02a11c42a21f6e2b7ae3ba7f7efa016c26066f6d0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\early_no_sd_43_test.csv"
+  },
+  "g2/sports/release/early_no_sd_44_test.csv": {
+    "sha256": "562ed8c329502f82c4301e64341904cfa3f129ff43f9fa274ae0a40cc335afa5",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\early_no_sd_44_test.csv"
+  },
+  "g2/sports/release/early_no_sd_45_test.csv": {
+    "sha256": "71aaece8bfcb9561fc13621da8be9a8ca90427ec865f66601306f79b44fdfa3c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\early_no_sd_45_test.csv"
+  },
+  "g2/sports/release/early_no_sd_46_test.csv": {
+    "sha256": "19d52ddec8c72032594740689d3026f7cfd6c9e4b95f29e52c202ba92efc9ece",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\early_no_sd_46_test.csv"
+  },
+  "g2/sports/release/id_plus_meta_42_test.csv": {
+    "sha256": "6d9a8d21dc4455c9b53696f523bbb0b1ebe0b1d2b402f1cbef2ee3b2688e2fbb",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\id_plus_meta_42_test.csv"
+  },
+  "g2/sports/release/id_plus_meta_43_test.csv": {
+    "sha256": "edd70084625ae221a27c6890b2c940bf9a5f0bae1b388468962ffe82b4d60439",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\id_plus_meta_43_test.csv"
+  },
+  "g2/sports/release/id_plus_meta_44_test.csv": {
+    "sha256": "a0b82b321650379e67b51e0f15e2b682fd2687cd0152d99b465360e0f3d07980",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\id_plus_meta_44_test.csv"
+  },
+  "g2/sports/release/id_plus_meta_45_test.csv": {
+    "sha256": "743d0695ca110a0c73a14880a594a0018be052684da78dddc7338cc121dbdc4d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\id_plus_meta_45_test.csv"
+  },
+  "g2/sports/release/id_plus_meta_46_test.csv": {
+    "sha256": "4999aa33d07d80d069c20518b99ef8b61e0e45264eb4b6f1a02819bd71e26ecd",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\id_plus_meta_46_test.csv"
+  },
+  "g2/sports/release/early_plus_meta_42_test.csv": {
+    "sha256": "0a57bef2fc2bad18b145403fec4b7f5baebbf11aed3ca0b56891c37697186314",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\early_plus_meta_42_test.csv"
+  },
+  "g2/sports/release/early_plus_meta_43_test.csv": {
+    "sha256": "3a547ad85b1ab6c922d32fa6552e964988ca8ed6be42012505b6f305fe605aa8",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\early_plus_meta_43_test.csv"
+  },
+  "g2/sports/release/early_plus_meta_44_test.csv": {
+    "sha256": "94c08292bf6d1b4642f57d9ca1eae21c77a13cb5681d2449bbd46eaff1244d62",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\early_plus_meta_44_test.csv"
+  },
+  "g2/sports/release/early_plus_meta_45_test.csv": {
+    "sha256": "1ecf17053afabdccc4e0ae3574867023a60bd2521874538569dc903273585668",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\early_plus_meta_45_test.csv"
+  },
+  "g2/sports/release/early_plus_meta_46_test.csv": {
+    "sha256": "f2c2b19c10e272f1f50087f1d0ec29b122da083da769e183819320f21a1280b8",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\early_plus_meta_46_test.csv"
+  },
+  "g2/sports/release/uasf_42_test.csv": {
+    "sha256": "a925535ad3f2b2a43504bd7db575856ab5076cc3a4b30120e2eceb586eff56be",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\uasf_42_test.csv"
+  },
+  "g2/sports/release/uasf_43_test.csv": {
+    "sha256": "0f45a4a924f13d44ec1a30f3f5d90347ddd8985febce9ced860063d987f89093",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g2\\sports\\release\\uasf_43_test.csv"
+  },
+  "g2/sports/release/uasf_44_test.csv": {
+    "sha256": "efaa576eade0ff50515dc9d190377f6e5a6dfd7197f15fd3ddd5a907fce02510",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\uasf_44_test.csv"
+  },
+  "g2/sports/release/uasf_45_test.csv": {
+    "sha256": "568cf5c771f48c9fd587aa16ab849fe3ded3a7e1735493b0ca4fca7d62c26582",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\uasf_45_test.csv"
+  },
+  "g2/sports/release/uasf_46_test.csv": {
+    "sha256": "da622e4b9a0fcdf4a945211fcc0b43a3e76604d2dc77fa25247463942963e0c8",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g2\\sports\\release\\uasf_46_test.csv"
+  },
+  "g3a/marginal_effects_ci.csv": {
+    "sha256": "f61b686e01c29e71bef86b2063e749784a4c11a4d13a1ff83ad7651492edbd5c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3a\\marginal_effects_ci.csv"
+  },
+  "g3a/marginal_effects_by_seed.csv": {
+    "sha256": "02cfad6a439dbd47c6be058d4c6e146cc5010e9e1c24ea34b8d8ce9fd82782ae",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3a\\marginal_effects_by_seed.csv"
+  },
+  "primary/beauty/id_42/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\jobs\\id_42\\completed.json",
+    "sha256": "8c73bd8705a0b35da380e346939a273297f09014acb15f2e1bff493cba1b144e"
+  },
+  "primary/beauty/id_43/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\jobs\\id_43\\completed.json",
+    "sha256": "a09b0086533af5ef7d598a6da6bbbd7d642114897c25e3cb41098b1d2b63b30e"
+  },
+  "primary/beauty/id_44/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\jobs\\id_44\\completed.json",
+    "sha256": "da998995edaa44acb10328ace0eaed6c8b488473837154f229eb521ba2fdc2da"
+  },
+  "primary/sports/id_42/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\sports\\jobs\\id_42\\completed.json",
+    "sha256": "d6d21f87aa4ea7792828cbab738e4aee603e692dacdab635ac0d489f9b551d23"
+  },
+  "primary/sports/id_43/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\sports\\jobs\\id_43\\completed.json",
+    "sha256": "a0d5cb602c38e5f1d14e50f20b7ea9cbb95f0a1300f962496f69323c353546bb"
+  },
+  "primary/sports/id_44/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\sports\\jobs\\id_44\\completed.json",
+    "sha256": "66caa79a2537a9b16270d6feda60a7d428a8aa2e2bae08f8c20ae1ae31a3d0b7"
+  },
+  "primary/toys/id_42/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\toys\\jobs\\id_42\\completed.json",
+    "sha256": "73b6e2498f9d062686dca265d09069c7eaf86962b1aba95df3d9439a7ca8a656"
+  },
+  "primary/toys/id_43/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\toys\\jobs\\id_43\\completed.json",
+    "sha256": "209ff747c3c1b8bcbe8525056328796d61c6f58d871e05e757e2075814db519d"
+  },
+  "primary/toys/id_44/completed.json": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\toys\\jobs\\id_44\\completed.json",
+    "sha256": "2c9090d68d08c5aab1f199f51834c0b71b0102ba3f504cb12531678ad2f7bc08"
+  },
+  "g3b/beauty/joint_missingness_by_seed.csv": {
+    "sha256": "2862da75896bd6abf8d5cf29baf0ca96d4fc9a50395875fe0f8206cbb0aca7ae",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\joint_missingness_by_seed.csv"
+  },
+  "g3b/beauty/joint_missingness_summary.csv": {
+    "sha256": "31317b1ec24b2693ca9aa586dd9ee48ebd6358c083ed8dbbfb4f604ce0d5bf7a",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\joint_missingness_summary.csv"
+  },
+  "g3b/beauty/masks/joint_seed_42_rate_0.00.csv": {
+    "sha256": "a264d04f3ca300552882376ced0002b3d8253117a8e8a0dc75d4af2ecac9b2b6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_42_rate_0.00.csv"
+  },
+  "g3b/beauty/cases/early_CBT_42/rate_0.00/per_user_test.csv": {
+    "sha256": "e6861be0a5a11262d7304f43a7f4b678f02c11c2377fa38a929df5b6b5527a22",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_42\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_42_rate_0.20.csv": {
+    "sha256": "51d008f820503e5ff017fce855cb6fcdf2b6617fc97844df6469f1575ec70e67",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_42_rate_0.20.csv"
+  },
+  "g3b/beauty/cases/early_CBT_42/rate_0.20/per_user_test.csv": {
+    "sha256": "d595b92102d773e0a3f517de6ec0d97bc40f7e4f4739ca3d539805926e4fb1ba",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_42\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_42_rate_0.40.csv": {
+    "sha256": "6bde00e010abdc8dd8205b89cd66b6431f5b09e524ece9f991c1a13a16fcaed2",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_42_rate_0.40.csv"
+  },
+  "g3b/beauty/cases/early_CBT_42/rate_0.40/per_user_test.csv": {
+    "sha256": "146a93d44ce9ca7598f800c8af59125c4f61d6872856e40bee6ec97cf35e4e9a",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_42\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_42_rate_0.60.csv": {
+    "sha256": "af1e15497b2392955f38e093141ea8c63b7a97977cc574b80eb92e4ebdf46c05",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_42_rate_0.60.csv"
+  },
+  "g3b/beauty/cases/early_CBT_42/rate_0.60/per_user_test.csv": {
+    "sha256": "befd6e43bae6ca1b17aac746090f59684e835f8dc48dbb7523a7353cdcee65e9",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_42\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_42_rate_0.80.csv": {
+    "sha256": "579d303f75e51a840ead41d994b796b8527305b27bd138b6a92125617111c030",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_42_rate_0.80.csv"
+  },
+  "g3b/beauty/cases/early_CBT_42/rate_0.80/per_user_test.csv": {
+    "sha256": "9c3f15a4439d98ab8f2dcf02691d41371f130e0702f60c546352b3e4287dbf47",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_42\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_42/rate_0.00/per_user_test.csv": {
+    "sha256": "5d7652f314782358f7131710ff6282118f888f9db6b27891c12e53e97017fa1f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_42\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_42/rate_0.20/per_user_test.csv": {
+    "sha256": "13db097531af32b1b05abfd9c68b4b6aa64e1d2906158f3359bfa96ae380f3c6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_42\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_42/rate_0.40/per_user_test.csv": {
+    "sha256": "3d6d8c1cfaf746da7ebd6209a6095220de1ce53e7413c01c76d549bc7ee70ced",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_42\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_42/rate_0.60/per_user_test.csv": {
+    "sha256": "c9c26f662a9c2cc41314d6b0133b1bdde82536b04c6ecf75ec7e123774f885f8",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_42\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_42/rate_0.80/per_user_test.csv": {
+    "sha256": "362cc0cb3385061254fa3739147f8c19d544b3c279e3f0f6e687625560e71155",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_42\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_43_rate_0.00.csv": {
+    "sha256": "a264d04f3ca300552882376ced0002b3d8253117a8e8a0dc75d4af2ecac9b2b6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_43_rate_0.00.csv"
+  },
+  "g3b/beauty/cases/early_CBT_43/rate_0.00/per_user_test.csv": {
+    "sha256": "dd721e35b844136157e602be7718d81367af7ae093899184cd67fbcb8b2aded7",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_43\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_43_rate_0.20.csv": {
+    "sha256": "b1d5c7ad30930408615790e261a61c948537eb6aa4602c6e8bc5ed948b8e57ff",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_43_rate_0.20.csv"
+  },
+  "g3b/beauty/cases/early_CBT_43/rate_0.20/per_user_test.csv": {
+    "sha256": "0c4f296787c18c8dded1cf6a5c167a75b4afe23307ef8d410609c33df4b003f6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_43\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_43_rate_0.40.csv": {
+    "sha256": "1f82b2fc1c7f38b59137253a4622a868ba4779d371896268ac95cf7ad7f1e96a",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_43_rate_0.40.csv"
+  },
+  "g3b/beauty/cases/early_CBT_43/rate_0.40/per_user_test.csv": {
+    "sha256": "01b3784b89ed635d042d5b6c0589319d5234823edbf6b70767b94df4e6f3943c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_43\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_43_rate_0.60.csv": {
+    "sha256": "b624d9c727462d4fee00157142e193ab2829be53830118db6e28b3bf33e99373",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_43_rate_0.60.csv"
+  },
+  "g3b/beauty/cases/early_CBT_43/rate_0.60/per_user_test.csv": {
+    "sha256": "5688dc4dda5d1d8bc53c8e4030c035647c868bd68c55c4d8d95ff8621cce5400",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_43\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_43_rate_0.80.csv": {
+    "sha256": "89760dc2d54a9a207988242c1fa628fe04c09993f94ff5d3f369081dd5b47dcd",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_43_rate_0.80.csv"
+  },
+  "g3b/beauty/cases/early_CBT_43/rate_0.80/per_user_test.csv": {
+    "sha256": "f979ec1ca44dad2ee525866bd713b68f68714bd59908e755470d62a2642db6ed",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_43\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_43/rate_0.00/per_user_test.csv": {
+    "sha256": "adc3115862548796085b5fe58b6f8a06778e7a867f656a26cb0f6e8e31fa7f40",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_43\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_43/rate_0.20/per_user_test.csv": {
+    "sha256": "5ee0461008c0f56309b7bfdb6a3021503c6da38ab18982b7e9bf117422cf22ae",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_43\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_43/rate_0.40/per_user_test.csv": {
+    "sha256": "6f0bd4bdde34346fe0ab65ed494c2c0b461d8a4b317c0d26aef2516380d71ee9",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_43\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_43/rate_0.60/per_user_test.csv": {
+    "sha256": "b364b0439440a39cb8f134db38ba037ed4fb9ee77f566dc31dd7e2d88d62f818",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_43\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_43/rate_0.80/per_user_test.csv": {
+    "sha256": "e01dc969a0376364530d7058c921a5d7c4e01ca0fbafd664407241294a290b29",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_43\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_44_rate_0.00.csv": {
+    "sha256": "a264d04f3ca300552882376ced0002b3d8253117a8e8a0dc75d4af2ecac9b2b6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_44_rate_0.00.csv"
+  },
+  "g3b/beauty/cases/early_CBT_44/rate_0.00/per_user_test.csv": {
+    "sha256": "1b836a21644d87ac54d119078af08eae668e5559655391ac2f0fdf55b0f0b9c4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_44\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_44_rate_0.20.csv": {
+    "sha256": "1bf7876d2903a0e0c4dde148bf9a506a1e1f458de836a84b36b75e5f66a82c8e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_44_rate_0.20.csv"
+  },
+  "g3b/beauty/cases/early_CBT_44/rate_0.20/per_user_test.csv": {
+    "sha256": "7bcb8f1023b21c0fca5dc5418b77cd4a77eac68d1f02520b550deaa305d17c88",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_44\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_44_rate_0.40.csv": {
+    "sha256": "5a0d53ddacf4fb0919f02ba41ade8f54bca8b178e0d8539ffe63f7c496f45226",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_44_rate_0.40.csv"
+  },
+  "g3b/beauty/cases/early_CBT_44/rate_0.40/per_user_test.csv": {
+    "sha256": "b740b2900d293042c644d0e22e0d325287df04a64dacbbb4728e1d54e1a06113",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_44\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_44_rate_0.60.csv": {
+    "sha256": "00a553c903ab159783db87516c20395b73ebdb86794baea5610c3668900d31aa",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_44_rate_0.60.csv"
+  },
+  "g3b/beauty/cases/early_CBT_44/rate_0.60/per_user_test.csv": {
+    "sha256": "685395ea558e3adbb07610ea9413b58598e00412450e6f096533145c37cf982a",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_44\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/beauty/masks/joint_seed_44_rate_0.80.csv": {
+    "sha256": "07131149b10fbcbb97b2ace457ae525b8c7a9ff52c3b355ded57d1eff1e7b554",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\masks\\joint_seed_44_rate_0.80.csv"
+  },
+  "g3b/beauty/cases/early_CBT_44/rate_0.80/per_user_test.csv": {
+    "sha256": "98d5fff8bcf4c721021cdc591276512d06066fb65420a50c448e10e1d2e46000",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_CBT_44\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_44/rate_0.00/per_user_test.csv": {
+    "sha256": "09021abbcc6f2ac12a318c8744fda1c4ec80e032c1e6d7656c0f29440c13a5b3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_44\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_44/rate_0.20/per_user_test.csv": {
+    "sha256": "ec2692e12f0c2fa845486b173908d41f88ef7038ac5f8fce59f883cbbd525ebb",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_44\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_44/rate_0.40/per_user_test.csv": {
+    "sha256": "4c406b79c57e9b5c8ea65e350f6bd7a195905d0237005d6b111311aefd1778f9",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_44\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_44/rate_0.60/per_user_test.csv": {
+    "sha256": "037ca8a118e8e54a294ae929d1b9d044c66f7fdb1581c2c9fa38d0c321c5fba2",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_44\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/beauty/cases/early_sd_44/rate_0.80/per_user_test.csv": {
+    "sha256": "167669d7cf30496c7f71745c1370f369b3066e79db479475f83edc9fd29c93dd",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\beauty\\cases\\early_sd_44\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/sports/joint_missingness_by_seed.csv": {
+    "sha256": "8f17531277f35b7043608d316c272bdd30a4495d5b9ac538a0a88aeb2d236d63",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\joint_missingness_by_seed.csv"
+  },
+  "g3b/sports/joint_missingness_summary.csv": {
+    "sha256": "442370ab38bd77d18d018e633e667ff99d7d71df535cb74c75e7a5efbdcedfe7",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\joint_missingness_summary.csv"
+  },
+  "g3b/sports/masks/joint_seed_42_rate_0.00.csv": {
+    "sha256": "67ad352cd6f20a698909609a4b7898beb0157db68b027cb8f0c3c81c8348b3c3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_42_rate_0.00.csv"
+  },
+  "g3b/sports/cases/early_CBT_42/rate_0.00/per_user_test.csv": {
+    "sha256": "bfc2b729431dbcc6984df06ba68c3da9324140be83f084360c3ce1f25543984f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_42\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_42_rate_0.20.csv": {
+    "sha256": "b280c93806280184849e0364ce2a2faf1eeedb8e25951eefeea4a4c94ca12e3d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_42_rate_0.20.csv"
+  },
+  "g3b/sports/cases/early_CBT_42/rate_0.20/per_user_test.csv": {
+    "sha256": "fd1f8f68661871ef4838f8ec94d6e4890a3545f8b585b2511c7cf7339c14d7a5",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_42\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_42_rate_0.40.csv": {
+    "sha256": "2a36ae8638404f4689a8b1d171c41b6bc3982877394a3e89662b3887977b9617",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_42_rate_0.40.csv"
+  },
+  "g3b/sports/cases/early_CBT_42/rate_0.40/per_user_test.csv": {
+    "sha256": "1487c25e21b58115f16298501ee41c6ab4eaf6e38754370bdcefc5dfd664ccfd",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_42\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_42_rate_0.60.csv": {
+    "sha256": "9d10edd022fac1def413601e4b8dcf6c00a0cf2448bd1935da677c7a8e25d5a2",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_42_rate_0.60.csv"
+  },
+  "g3b/sports/cases/early_CBT_42/rate_0.60/per_user_test.csv": {
+    "sha256": "19f1cac337df445473b7f26dfcfbedb131f5ab0c34ba9f1b0256a195132b0ee0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_42\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_42_rate_0.80.csv": {
+    "sha256": "64e60ebf4e6b5ae1a9dba675bbe82a88f3043a6b3a257c784e1212736fc3a793",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_42_rate_0.80.csv"
+  },
+  "g3b/sports/cases/early_CBT_42/rate_0.80/per_user_test.csv": {
+    "sha256": "b0d72cb4fe2eebafedeffde1fb268810253d1db72bf3e56a7c1d6ee0660aa824",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_42\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_42/rate_0.00/per_user_test.csv": {
+    "sha256": "5af4e022d8ba9eecd7dbbd5761208bd9b65713a860cb20c129af08f13124d8ec",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_42\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_42/rate_0.20/per_user_test.csv": {
+    "sha256": "b282777c18eec50e4ef2a62f1c458ae83b6d23f3d1edd4098a90d68b92bc12e6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_42\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_42/rate_0.40/per_user_test.csv": {
+    "sha256": "9c0a3f6d38fd6e75eca4360e80b4ce85444f2b62df5df591ce50a2b83a8297c5",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_42\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_42/rate_0.60/per_user_test.csv": {
+    "sha256": "31e5a03b6835712cb7eb27b3d946d9d4aff3216063c133eb0ccceb9605151f29",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_42\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_42/rate_0.80/per_user_test.csv": {
+    "sha256": "01789451dd08efcbcf8d1bdc1f2a7a6f8c40d7686c43d0a1be611b910f7f82fb",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_42\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_43_rate_0.00.csv": {
+    "sha256": "67ad352cd6f20a698909609a4b7898beb0157db68b027cb8f0c3c81c8348b3c3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_43_rate_0.00.csv"
+  },
+  "g3b/sports/cases/early_CBT_43/rate_0.00/per_user_test.csv": {
+    "sha256": "f0493a1822ab241fb98f1dd02a11c42a21f6e2b7ae3ba7f7efa016c26066f6d0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_43\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_43_rate_0.20.csv": {
+    "sha256": "408d0c4c3eb7dcca8cb227c2ad00c43cc07ce18b1b65caabc1cd04f966ebc850",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_43_rate_0.20.csv"
+  },
+  "g3b/sports/cases/early_CBT_43/rate_0.20/per_user_test.csv": {
+    "sha256": "e1b353b3b13c264ae49e8c92f4b6a63d960aa0d08ea940ac0211d280967521af",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_43\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_43_rate_0.40.csv": {
+    "sha256": "b8c7feb1aaaeec76f8ceb744d01e0d8f92442f91b1d97789ece6c4ca4e9eb75e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_43_rate_0.40.csv"
+  },
+  "g3b/sports/cases/early_CBT_43/rate_0.40/per_user_test.csv": {
+    "sha256": "f642f424a326c53d859bbf7caa11a2236941abbb3999d2b89587517e2e94244b",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_43\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_43_rate_0.60.csv": {
+    "sha256": "75707d8c6124c3d5fb0ea501686a9bd897b266d0094c38de1c2ec261098d931e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_43_rate_0.60.csv"
+  },
+  "g3b/sports/cases/early_CBT_43/rate_0.60/per_user_test.csv": {
+    "sha256": "76012b2b4e16c390f4e0c441334acc915bc5f78473a62e4f1cb2cfad2110ef79",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_43\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_43_rate_0.80.csv": {
+    "sha256": "5300e20ac58ec6eea053693979068a33b658900d5956a65719b5472860d89732",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_43_rate_0.80.csv"
+  },
+  "g3b/sports/cases/early_CBT_43/rate_0.80/per_user_test.csv": {
+    "sha256": "d8c0f9966cd23b79d8a1b9dce6209e489889b3f32b175bc3dc2c4a7adc89ecca",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_43\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_43/rate_0.00/per_user_test.csv": {
+    "sha256": "35ccddabc5a90dbd354a10d34340c84869442831c599425233a6ef2703b2cfa0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_43\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_43/rate_0.20/per_user_test.csv": {
+    "sha256": "593a917cd4ed1c5d200dbe6a85629cef05a14372f89e322b3dc5329c5592b097",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_43\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_43/rate_0.40/per_user_test.csv": {
+    "sha256": "7d23d6289de49a135658e317dbf2f1e566969c70a66547ed58b637f76756ca0c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_43\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_43/rate_0.60/per_user_test.csv": {
+    "sha256": "8d6b4d96715cc09203402e145fc8929450a96465abebc8d1952ef2a6b3d16d68",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_43\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_43/rate_0.80/per_user_test.csv": {
+    "sha256": "0ed45bd756e0f0af9172333a49268c740933e1613bb89e4f9baff9e25b76de40",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_43\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_44_rate_0.00.csv": {
+    "sha256": "67ad352cd6f20a698909609a4b7898beb0157db68b027cb8f0c3c81c8348b3c3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_44_rate_0.00.csv"
+  },
+  "g3b/sports/cases/early_CBT_44/rate_0.00/per_user_test.csv": {
+    "sha256": "562ed8c329502f82c4301e64341904cfa3f129ff43f9fa274ae0a40cc335afa5",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_44\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_44_rate_0.20.csv": {
+    "sha256": "8f94d0f796b5b8fef8bebabdb3b4bf92efa3fe285dd44793f87eec9d9aa8abe0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_44_rate_0.20.csv"
+  },
+  "g3b/sports/cases/early_CBT_44/rate_0.20/per_user_test.csv": {
+    "sha256": "860f9ac55f743031d84f9598917ff632e546c833b2f974b75f794d6e4547fd6d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_44\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_44_rate_0.40.csv": {
+    "sha256": "8e4633adb65672379023c191ddbd81b041e252c65ba79bbea31e9b896b1c5ca4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_44_rate_0.40.csv"
+  },
+  "g3b/sports/cases/early_CBT_44/rate_0.40/per_user_test.csv": {
+    "sha256": "4c6495e33f113bc15557fd07efb751446429c6bd038315864132a6fe26dcc3cc",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_44\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_44_rate_0.60.csv": {
+    "sha256": "bef1c83d47b86ce0eda5e750bbebc569c8bf2331fda0daf6f7efbf80d773bdf6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_44_rate_0.60.csv"
+  },
+  "g3b/sports/cases/early_CBT_44/rate_0.60/per_user_test.csv": {
+    "sha256": "538bed90ee00ce453d3eb61526f2fecead00358672f72bb0653e341c816ebd05",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_44\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/sports/masks/joint_seed_44_rate_0.80.csv": {
+    "sha256": "105d7f627296023b4124e382405b5ac91ecd61488674691a1e26d1c618bf27e6",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\masks\\joint_seed_44_rate_0.80.csv"
+  },
+  "g3b/sports/cases/early_CBT_44/rate_0.80/per_user_test.csv": {
+    "sha256": "87fb0aee60cb37d7357197a5446f781eb824056deb406c8e970ab23ab152f79e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_CBT_44\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_44/rate_0.00/per_user_test.csv": {
+    "sha256": "574f7c68fe7a2ddc9928bbcd409ffe4f6a6e62730c3736443719704ab83393db",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_44\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_44/rate_0.20/per_user_test.csv": {
+    "sha256": "60a1b50331cf061e7f3c256db4d5cd7b5fd5f5dea7c0327b71eef7107356ecbf",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_44\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_44/rate_0.40/per_user_test.csv": {
+    "sha256": "78d7c7b0b407c574ee7928091ea3e1b5ec354a87f75c73f4c8dca2d416402657",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_44\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_44/rate_0.60/per_user_test.csv": {
+    "sha256": "ae0d7c7ca6d6dad9eec9d5881f799371a27dba88a13da2937d111c2790b8e2cc",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_44\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/sports/cases/early_sd_44/rate_0.80/per_user_test.csv": {
+    "sha256": "9cabfb654b5218784d2a841750fa7d333722a8a4096555ebbd2c9d72317e5a0e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\sports\\cases\\early_sd_44\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/toys/joint_missingness_by_seed.csv": {
+    "sha256": "5fd35369f2a083ac8a50a4c6e52c908c6a9e082e2c169b7145240b3046e1551f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\joint_missingness_by_seed.csv"
+  },
+  "g3b/toys/joint_missingness_summary.csv": {
+    "sha256": "614137e589374b95d1c3e40e9db45d94b3bb04c2a236e8894dc1f9bb8de92049",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\joint_missingness_summary.csv"
+  },
+  "g3b/toys/masks/joint_seed_42_rate_0.00.csv": {
+    "sha256": "b524b553f0dbf7369630aa0541cc8e97942cc20cd6f01e33ea4a32c20e69e687",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_42_rate_0.00.csv"
+  },
+  "g3b/toys/cases/early_CBT_42/rate_0.00/per_user_test.csv": {
+    "sha256": "5349352e79e742c469fce532469d2c471beb5183dbe7e9b68a94d4921dc15576",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_42\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_42_rate_0.20.csv": {
+    "sha256": "e6bb71bd16734ba8989702ca6f190c10f0f36eac25eeab486b8cc2dbf1bbdf1f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_42_rate_0.20.csv"
+  },
+  "g3b/toys/cases/early_CBT_42/rate_0.20/per_user_test.csv": {
+    "sha256": "c57e8ebac6dd118ba08ea5abd47586e5c4e66091093ff0e3b78697852517a5e7",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_42\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_42_rate_0.40.csv": {
+    "sha256": "80447f588f785f647a0b1eabc33463debe6da18ad72887d2dfb2f6e4c62ea504",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_42_rate_0.40.csv"
+  },
+  "g3b/toys/cases/early_CBT_42/rate_0.40/per_user_test.csv": {
+    "sha256": "7facc8a722111fbf0960e4eb39d37341fcb0ee34b475169646c53e5ae6655ee2",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_42\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_42_rate_0.60.csv": {
+    "sha256": "f81ac109800036e22c3d817181cb09659694a6cf09e0df1a7993c92c45bb47f3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_42_rate_0.60.csv"
+  },
+  "g3b/toys/cases/early_CBT_42/rate_0.60/per_user_test.csv": {
+    "sha256": "38368a49237b8f8a6918558340181e186851dfcfa62b6825c4573bba0f44c03e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_42\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_42_rate_0.80.csv": {
+    "sha256": "7fe5060811ece79d8bf46c334f30a83b82c7e51bd521c6a885dcf76c452eae6b",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_42_rate_0.80.csv"
+  },
+  "g3b/toys/cases/early_CBT_42/rate_0.80/per_user_test.csv": {
+    "sha256": "299805c89cdba48e450702d383ad5498d0eb396bee7c4dbb7f4d6d47ad94e8c3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_42\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_42/rate_0.00/per_user_test.csv": {
+    "sha256": "e47ad7ee5eae20e4de31f4ed9575eb3606e6a15ae7d70e435fee659699ceb257",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_42\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_42/rate_0.20/per_user_test.csv": {
+    "sha256": "eb254a13923847ead4ee0b0b477f9b2e235b3e89a084c6dcfc25374fa3ac5e9f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_42\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_42/rate_0.40/per_user_test.csv": {
+    "sha256": "496d47dfb6ffd71baf124403a167da57713021ae792f3eb5797481221ef60aa1",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_42\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_42/rate_0.60/per_user_test.csv": {
+    "sha256": "a9f04b58263785e2d4bbdb0afeb4e14c4c2257ca008d8fed3bca97ecc8a949d4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_42\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_42/rate_0.80/per_user_test.csv": {
+    "sha256": "a1b3060b5251a99c41fcbfef9cfa18f7c99b7b3b0027d35c5257babceaf06307",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_42\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_43_rate_0.00.csv": {
+    "sha256": "b524b553f0dbf7369630aa0541cc8e97942cc20cd6f01e33ea4a32c20e69e687",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_43_rate_0.00.csv"
+  },
+  "g3b/toys/cases/early_CBT_43/rate_0.00/per_user_test.csv": {
+    "sha256": "82bfd4f975bb917e9cf456d3e0880bcaace9b133b92c004b01900d3231f2d043",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_43\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_43_rate_0.20.csv": {
+    "sha256": "42940e5692bcf3adffe0245c8acbbf68fa9a434d113654c26f9a9079b50f27b3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_43_rate_0.20.csv"
+  },
+  "g3b/toys/cases/early_CBT_43/rate_0.20/per_user_test.csv": {
+    "sha256": "df5b01251519e765c42e8590a133df0fc0b5041757ae7cc474f6f86724782169",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_43\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_43_rate_0.40.csv": {
+    "sha256": "364a37e21ee00e99d14a3684dbba56758fe1c03f9f9a1e63cb46b3731303a9d5",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_43_rate_0.40.csv"
+  },
+  "g3b/toys/cases/early_CBT_43/rate_0.40/per_user_test.csv": {
+    "sha256": "8e123feab3a7fdd531090862391adc9d632adb34236da5e8c81a0593ccddbed4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_43\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_43_rate_0.60.csv": {
+    "sha256": "96ff429cd8af2aaec662d1115788e114ed94abbff275c77d12dbf717ac8eb047",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_43_rate_0.60.csv"
+  },
+  "g3b/toys/cases/early_CBT_43/rate_0.60/per_user_test.csv": {
+    "sha256": "15705b87a98dd98d46c6e4a18a45fb11b5a67bb22ba8df377c43fef5c91832fd",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_43\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_43_rate_0.80.csv": {
+    "sha256": "a1d2870dbbf899f13d20b7cf9758cc6d12329789f0546a7d955f67e3102b6bcb",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_43_rate_0.80.csv"
+  },
+  "g3b/toys/cases/early_CBT_43/rate_0.80/per_user_test.csv": {
+    "sha256": "6a447d58b9a79f861e32feee7572d7d2ded517bff1696501707f75a31cc94794",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_43\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_43/rate_0.00/per_user_test.csv": {
+    "sha256": "0476d9d3acf3d419fac2fcfd508f3ace78b3bf611b4f0521c328b79a11707255",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_43\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_43/rate_0.20/per_user_test.csv": {
+    "sha256": "1276f3e6574b9cbab6186b7c21149dc95515c14f88c532f49bfa78a7308987a8",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_43\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_43/rate_0.40/per_user_test.csv": {
+    "sha256": "4dd62bc5d9b3cd71cab219bdb419261ceea39e8d92163b6df48b1073415126c0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_43\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_43/rate_0.60/per_user_test.csv": {
+    "sha256": "c201b03f7fc20f9576f6fe18cc8717a5924c1624b1be83a7a31070f00c1ce551",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_43\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_43/rate_0.80/per_user_test.csv": {
+    "sha256": "1730e978a784687cd01d382ba0776dd3c37a1bcb26b40eec70cefec6010512fa",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_43\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_44_rate_0.00.csv": {
+    "sha256": "b524b553f0dbf7369630aa0541cc8e97942cc20cd6f01e33ea4a32c20e69e687",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_44_rate_0.00.csv"
+  },
+  "g3b/toys/cases/early_CBT_44/rate_0.00/per_user_test.csv": {
+    "sha256": "4868a95400ea61991713de58d209c2ea520e45c8a99fe5c7f217920464d5204d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_44\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_44_rate_0.20.csv": {
+    "sha256": "1fcd4c20c6136e4406d3a9f672dda533049be517b4a107a1e2f607c85c23200f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_44_rate_0.20.csv"
+  },
+  "g3b/toys/cases/early_CBT_44/rate_0.20/per_user_test.csv": {
+    "sha256": "d0423c9a9ffacae73d9ca18948594a7e8e3803f339efe9e86555c384e503a616",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_44\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_44_rate_0.40.csv": {
+    "sha256": "4b39eb9d8d454c9c645700edccee5de0b73097ac157eeaa2e52fa19ba34dce58",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_44_rate_0.40.csv"
+  },
+  "g3b/toys/cases/early_CBT_44/rate_0.40/per_user_test.csv": {
+    "sha256": "a3d2dc4dd9f0cbcfa636c089805036809f8fb635fee46472c39e72eb78a8169f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_44\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_44_rate_0.60.csv": {
+    "sha256": "3d2df2fa121aa7ef2efe7e43a97fc68254215334572852a60c1532ac0c7b321d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_44_rate_0.60.csv"
+  },
+  "g3b/toys/cases/early_CBT_44/rate_0.60/per_user_test.csv": {
+    "sha256": "b39114d3e179d92a4121d5d33a227b4b6494bdf30395a450d27473d8176a2a63",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_44\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/toys/masks/joint_seed_44_rate_0.80.csv": {
+    "sha256": "dbab635feeaffba74b3a3089e054b680fd3da3f1321e3bdbfd59c3ddfd6559a0",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\masks\\joint_seed_44_rate_0.80.csv"
+  },
+  "g3b/toys/cases/early_CBT_44/rate_0.80/per_user_test.csv": {
+    "sha256": "cd77e286b24da74b306272c886490e62eacb233c53ea512381dde00e424c1245",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_CBT_44\\rate_0.80\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_44/rate_0.00/per_user_test.csv": {
+    "sha256": "4ce628d45ee8fb7dc9d9cf4e9a4a4146dc6a0a281ee4b90a87c93a28b978775e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_44\\rate_0.00\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_44/rate_0.20/per_user_test.csv": {
+    "sha256": "c9efbf50961a645cce1cb28575e691200c26aee76c210c2b88dd21e147db8a99",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_44\\rate_0.20\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_44/rate_0.40/per_user_test.csv": {
+    "sha256": "e7271452d05bd38278313b3ab8024631765eb900be0382f1c439a20522d3ce6d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_44\\rate_0.40\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_44/rate_0.60/per_user_test.csv": {
+    "sha256": "74d4e6da0c8ed671596e250c01e595e83f1592305a394396514693ead6b4864e",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_44\\rate_0.60\\per_user_test.csv"
+  },
+  "g3b/toys/cases/early_sd_44/rate_0.80/per_user_test.csv": {
+    "sha256": "2608f942c1123f2cedc1cc41682d4cbe2eb910897f505310d800dea5d8d5112f",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3b\\toys\\cases\\early_sd_44\\rate_0.80\\per_user_test.csv"
+  },
+  "g3c/sports/release/g3c_by_seed.csv": {
+    "sha256": "189ff6b55944f60a7d4704402dd14cf7b2258ff816d218908c26ce3becf78278",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3c\\sports\\release\\g3c_by_seed.csv"
+  },
+  "g3c/sports/release/g3c_paired_ci.json": {
+    "sha256": "6c8996aec541c261badc972991ff704ecbd8bcba327b4b2ec85f418392b22342",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3c\\sports\\release\\g3c_paired_ci.json"
+  },
+  "g3d/beauty/release/gate_summary.csv": {
+    "sha256": "6028e171d14b174bad027a07c7dc07ffd42549b9426f239af017f201eed4c8b2",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3d\\beauty\\release\\gate_summary.csv"
+  },
+  "g3d/beauty/release/gate_metrics_by_seed.csv": {
+    "sha256": "a1d31de02d0bf4fdf4579ce0f12893af401e8a89ac149d365686736c20c96aee",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3d\\beauty\\release\\gate_metrics_by_seed.csv"
+  },
+  "g3d/beauty/release/paired_comparisons.csv": {
+    "sha256": "65e706e88c9401d9e6407f70f109d09fadd0e706f7dced4be1d475b729085d7d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3d\\beauty\\release\\paired_comparisons.csv"
+  },
+  "g3d/beauty/labels_by_seed_source.csv": {
+    "sha256": "3dd8d6d147ddd478b77b6c5f494f8d9d15d077c1bf5738976989fcfacd580841",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3d\\beauty\\labels_by_seed_source.csv"
+  },
+  "g3d/beauty/release/gate_alpha_by_seed_source_split.csv": {
+    "sha256": "e9f28c879bdbc4379816247ae7490c039f2546107e11db4d557a4c1a79a334c9",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3d\\beauty\\release\\gate_alpha_by_seed_source_split.csv"
+  },
+  "g3d/beauty/release/uasf_non_harmful_42_per_user_test.csv": {
+    "sha256": "3e8345220453b36ac6c43fc1a63e1e8edc6a43be88d91c0283a220d36f931b67",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3d\\beauty\\release\\uasf_non_harmful_42_per_user_test.csv"
+  },
+  "primary/beauty/early_sd_42/CBT_test.csv": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\evaluations\\early_sd_42\\CBT_test.csv",
+    "sha256": "b53602baa80603252349db35c708733abe5d11a4466897195449d5d7b8168fe2"
+  },
+  "g3d/beauty/release/uasf_non_harmful_43_per_user_test.csv": {
+    "sha256": "ab5d0a5afc83b82b4e2d71eb8f6595c170e741400a5e122ad07a25865b0ab0a3",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3d\\beauty\\release\\uasf_non_harmful_43_per_user_test.csv"
+  },
+  "primary/beauty/early_sd_43/CBT_test.csv": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\evaluations\\early_sd_43\\CBT_test.csv",
+    "sha256": "20c9436c17d9703093bcd18b31472f21f22d31e0b9790a6bf154ece248854ced"
+  },
+  "g3d/beauty/release/uasf_non_harmful_44_per_user_test.csv": {
+    "sha256": "849b69e71153a6aa65be15644c578cabe9d9f0c7588b6efd88a9e9b4e844aa08",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3d\\beauty\\release\\uasf_non_harmful_44_per_user_test.csv"
+  },
+  "primary/beauty/early_sd_44/CBT_test.csv": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\evaluations\\early_sd_44\\CBT_test.csv",
+    "sha256": "a1a90b6a7d2705e6b0ae9115fbfd6e2d3bc8414f6f00b1c28dbb8a366f4e78b0"
+  },
+  "g3d/beauty/release/uasf_non_harmful_45_per_user_test.csv": {
+    "sha256": "112b719a5ce86234f7ea3b3287ccfa74cf08405df27fd47b866701cbd5e83c4d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\g3d\\beauty\\release\\uasf_non_harmful_45_per_user_test.csv"
+  },
+  "primary/beauty/early_sd_45/CBT_test.csv": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\evaluations\\early_sd_45\\CBT_test.csv",
+    "sha256": "88b9b1a28ddc2f08207978345bf97adfa1478b9a11283a1da6855b2224671190"
+  },
+  "g3d/beauty/release/uasf_non_harmful_46_per_user_test.csv": {
+    "sha256": "3dd6a56f09fd617166ee684629dcef296fab067e7f6f1186926777e9f339a044",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\g3d\\beauty\\release\\uasf_non_harmful_46_per_user_test.csv"
+  },
+  "primary/beauty/early_sd_46/CBT_test.csv": {
+    "path": "D:\\Github\\uasf-seqrec\\runs\\memo0711_v3\\beauty\\evaluations\\early_sd_46\\CBT_test.csv",
+    "sha256": "69dd7c96cb52ff3ee2a4f28c41f7f02bade8ad9ea275fd0577a5cdccf2aa6ae7"
+  },
+  "k4/beauty/release/k4_extra_seeds_summary.csv": {
+    "sha256": "78214b88fb3b82db89dddcdc016875a55223248d8e315f0ec6545c5c6d5ede24",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-001\\camera_ready_20261212\\k4\\beauty\\release\\k4_extra_seeds_summary.csv"
+  },
+  "k4/beauty/protocol.lock.json": {
+    "sha256": "1c6f4b5ed4ade4756778e77d3324b23f6f61956637482aabbac5bea92c8fa5f4",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\k4\\beauty\\protocol.lock.json"
+  },
+  "k4/beauty/freeze.json": {
+    "sha256": "1a3884048cebe505108d14ee6d583f61797377c0c5afe323d4bbc9be4c388462",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\k4\\beauty\\freeze.json"
+  },
+  "temporal_audit/temporal_audit.csv": {
+    "sha256": "e41b7b594333d833a6ed0552e345f25984899f4f5a469125d454437f6db8a26c",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\temporal_audit\\temporal_audit.csv"
+  },
+  "corrected_p/test_family_comparisons_corrected.csv": {
+    "sha256": "a9a102acd6a3de07d3fcd8aad3453effb8e40a55c93f425988f39f093b8ac20d",
+    "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\corrected_p\\test_family_comparisons_corrected.csv"
+  }
+}
