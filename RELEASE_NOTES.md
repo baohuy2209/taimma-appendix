@@ -1,39 +1,37 @@
-# v1.0.0 — Online Supplementary Appendix
+# v1.1.0 - Revised Appendix and Complete Supporting Data
 
-Supplementary material accompanying **Useful or Redundant? A Controlled Study of Item Metadata in Sequential Recommendation**.
-
-This release packages the online supplementary PDF, supporting numerical evidence, and appendix figures for the camera-ready paper. The original locked F2 validation decision and primary results are preserved.
+Supplementary material for **Useful or Redundant? A Controlled Study of Item Metadata in Sequential Recommendation**.
 
 ## Included material
 
-- Online supplementary appendix in PDF format.
-- **47 supporting data/evidence files** containing full-precision CSV tables, JSON summaries, and retained provenance records.
-- Two appendix figures, each provided in PDF and PNG formats: joint metadata missingness and single-source masking, with measured ID-only references.
-- README with a file-by-file evidence guide and statistical interpretation notes.
+- Updated 25-page `TAIMMA_Online_Appendix.pdf`.
+- **98 supporting data/evidence files**, including full-precision CSV tables, JSON summaries and provenance records.
+- Four figure assets: two figures, each in PDF and PNG format.
+- Updated README, data catalog, release manifest and SHA-256 checksums.
 
-## Experimental coverage
+## Changes from v1.0.0
 
-- Global temporal-split comparisons on Beauty, Sports, and Toys.
-- Stand-alone and conditional source contributions, including 36 exploratory marginal-effect confidence intervals.
-- Independent post-review seven-method Sports comparison over five seeds and its six paired comparisons.
-- Joint item-level metadata missingness on Beauty, Sports, and Toys, including realized mask rates and target-group summaries.
-- Beauty gate-label sensitivity analysis using non-harmful utility labels, gate-weight summaries, and comparisons against the original gate and ungated reference.
-- Sports Brand shuffling during training.
-- Additional Beauty joint residual-training seeds and retained comparability records.
-- Original-split temporal audit and the separate corrected Beauty comparison table.
+- Complete the G2 Sports matrices in Tables S18-S19: **7 methods x 5 seeds = 35 method-seed rows**, with both NDCG@10 and Recall@10. The ten previously unreported rows for the ungated and group-subset baselines were recovered by replaying the original frozen checkpoints, without retraining.
+- Verify the recovered G2 means, sample SDs and paired CIs against the original release: **46/46 comparisons passed**, maximum absolute difference approximately 9.7e-17.
+- Add row-level G2 provenance, complete seed matrices, frozen comparison records and recovery validation summaries.
+- Add consolidated global-temporal and joint-missingness tables, target-group summaries for Table S34, full-precision 80% single-source masking ratios for Table S35, and a descriptive K4 table containing seeds 42-44.
+- Retain separate historical/post-review origins and code-revision information for K4.
+- Align the appendix and documentation with the complete data coverage, including the S35 ratios of **0.581** for Beauty and **0.509** for Toys under Brand masking without source dropout.
 
-## Statistical and evidence notes
+## Statistical interpretation
 
-Ranking metrics are on the original 0–1 scale unless stated otherwise. Seed standard deviations and paired-user confidence intervals are identified separately. The 36 marginal-effect intervals are exploratory and unadjusted; the Sports and Beauty comparison families are corrected separately.
+Ranking metrics are on the original 0-1 scale unless stated otherwise. Sample SDs across training seeds and paired-user bootstrap CIs are different quantities. The 36 marginal-effect intervals are exploratory and unadjusted; the six Sports comparisons and ten Beauty comparisons remain separate multiplicity families.
 
-All seven Sports method aggregates and six paired contrasts are provided. Individual results are retained for 25 method–seed cells; ten cells for `all_fixed` and `group_subset` are marked NR because they were not retained individually in the supplied export. No individual values were reconstructed from aggregate statistics.
+The G2 recovery does not introduce new training runs or change the previously reported aggregate comparisons. The replay environment differs from the original GPU environment and is documented in the data. Empty target groups retain undefined metrics. The K4 historical seed and additional seeds use different code revisions; the three-row table is descriptive and is not an identical-version replication.
 
-Historical K4 seed 42 and the additional seeds record different code commits; this distinction is disclosed in the appendix.
+## Scope and archival citation
 
-## Scope
-
-This is a supplementary-document and numerical-evidence release. It excludes LaTeX source, raw Amazon data, item-level metadata, embeddings, checkpoints, full per-query rank archives, and training/inference code.
+This repository releases the appendix, numerical evidence and figures. Raw Amazon reviews, item-level metadata, embeddings, model checkpoints, full per-query rank archives, LaTeX source and training/inference implementation are excluded.
 
 Research implementation: https://github.com/baohuy2209/uasf-seqrec
 
-Please cite the paper and the actual Zenodo version DOI assigned to this supplementary release after archival.
+For citation, use the exact version DOI assigned to the supplementary archive associated with this release.
+
+## Previous version
+
+**v1.0.0** was the initial supplementary release, containing 47 data/evidence files, four figure assets and 25 individually retained G2 method-seed rows. Its missing-row coverage statements are superseded by v1.1.0.
