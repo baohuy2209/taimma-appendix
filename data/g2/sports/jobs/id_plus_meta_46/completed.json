@@ -1,0 +1,24 @@
+{
+  "job": "id_plus_meta_46",
+  "adopted_from": null,
+  "spec": {
+    "kind": "id",
+    "seed": 46,
+    "sources": [],
+    "embedding_dim": 64,
+    "max_seq_len": 50,
+    "dropout": 0.2,
+    "source_dropout": 0.0,
+    "all_off_probability": 0.0,
+    "source_dropout_mode": "sample",
+    "freeze_id": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  },
+  "fingerprint": "62049bb3950a81caeca165538d54c48d9be3f8e4838c9ce50e7df70d30633715",
+  "checkpoint": "attempt_001/checkpoint.pt",
+  "checkpoint_sha256": "be337904d99a9e129e64e051c093a4c17b54d8fbb57a93fd44128842790614f5",
+  "val_ndcg_10": 0.03885267516175928,
+  "best_epoch": 8,
+  "test_status": "NOT_OPENED"
+}

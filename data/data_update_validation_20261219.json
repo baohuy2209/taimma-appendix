@@ -1,0 +1,910 @@
+{
+  "status": "VALIDATED_DATA_ONLY_UPDATE",
+  "date": "2026-12-19",
+  "n_checks": 180,
+  "n_passed": 180,
+  "checks": [
+    {
+      "check": "archive_identity:corrected_p/test_family_comparisons_corrected.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/beauty/release/model_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/beauty/release/paired_contrasts.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/beauty/release/summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/beauty/split_statistics.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/sports/release/model_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/sports/release/paired_contrasts.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/sports/release/summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/sports/split_statistics.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/toys/release/model_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/toys/release/paired_contrasts.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/toys/release/summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g1/toys/split_statistics.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/gate_baselines/42.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/jobs/early_sd_42/completed.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/jobs/early_sd_43/completed.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/jobs/early_sd_44/completed.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/release/g2_family_comparisons.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/release/g2_paired_comparisons.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g2/sports/release/table_g2_sports_test.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3a/marginal_effects_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3a/marginal_effects_ci.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3b/beauty/joint_missingness_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3b/beauty/joint_missingness_summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3b/sports/joint_missingness_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3b/sports/joint_missingness_summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3b/toys/joint_missingness_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3b/toys/joint_missingness_summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3c/sports/release/g3c_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3c/sports/release/g3c_paired_ci.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3d/beauty/labels_by_seed_source.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3d/beauty/release/gate_alpha_by_seed_source_split.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3d/beauty/release/gate_metrics_by_seed.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3d/beauty/release/gate_summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:g3d/beauty/release/paired_comparisons.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:k4/beauty/freeze.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:k4/beauty/protocol.lock.json",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:k4/beauty/release/k4_extra_seeds_summary.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "archive_identity:temporal_audit/temporal_audit.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G1_coverage:beauty",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G1_summary:beauty:early_CBT:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.532318089225164e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:early_CBT:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.2793585635328952e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:early_CBT:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=8.044780119842443e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:early_CBT:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=5.399326818977812e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:early_CBT:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=9.497611030973019e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:id:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.412702842016003e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:id:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.675621868843738e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:id:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=4.2934406030425976e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:id:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=6.23416249179165e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:id:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:late_CBT:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.862999751833243e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:late_CBT:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.2959746043559335e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:late_CBT:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.136584296267955e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:late_CBT:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=6.724763974841341e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:beauty:late_CBT:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=5.551115123125783e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_coverage:sports",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G1_summary:sports:early_CBT:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.1023625588746366e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:early_CBT:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=5.3396956994911093e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:early_CBT:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=1.702197410802242e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:early_CBT:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=6.591949208711867e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:early_CBT:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=2.7755575615628914e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:id:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.122502256758253e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:id:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.2959746043559335e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:id:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=5.670377362099188e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:id:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=7.280417588240162e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:id:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=1.0299920638612292e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:late_CBT:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=8.803721640582296e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:late_CBT:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=5.0198560586078855e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:late_CBT:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=1.0364972768961422e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:late_CBT:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=3.2959746043559335e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:sports:late_CBT:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=6.852157730108388e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_coverage:toys",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G1_summary:toys:early_CBT:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.7838655819744105e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:early_CBT:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:early_CBT:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:early_CBT:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=3.426078865054194e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:early_CBT:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=6.938893903907228e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:id:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.591949208711867e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:id:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.515702048402126e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:id:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=8.164042358815848e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:id:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=8.256199543477116e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:id:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=9.400032835449323e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:late_CBT:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.2959746043559335e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:late_CBT:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.461491939777851e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:late_CBT:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=7.768308565858639e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:late_CBT:test_ndcg20",
+      "status": "PASS",
+      "details": "max_abs_error=7.001235528825145e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G1_summary:toys:late_CBT:test_recall20",
+      "status": "PASS",
+      "details": "max_abs_error=7.860465750519907e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G2_complete_35_cells",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G2_preserve_25_existing:g2_seed_metrics_available.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G2_existing_values:g2_seed_metrics_available.csv:ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=0.0; tolerance=1e-12"
+    },
+    {
+      "check": "G2_existing_values:g2_seed_metrics_available.csv:recall10",
+      "status": "PASS",
+      "details": "max_abs_error=0.0; tolerance=1e-12"
+    },
+    {
+      "check": "G2_preserve_25_existing:g2_seed_metrics_from_saved_ranks.csv",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G2_existing_values:g2_seed_metrics_from_saved_ranks.csv:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=0.0; tolerance=1e-12"
+    },
+    {
+      "check": "G2_existing_values:g2_seed_metrics_from_saved_ranks.csv:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=0.0; tolerance=1e-12"
+    },
+    {
+      "check": "G3a_108_seed_rows",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3a_36_contrasts_three_seeds",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3a_estimates",
+      "status": "PASS",
+      "details": "max_abs_error=9.996344030316351e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3a_seed_sd",
+      "status": "PASS",
+      "details": "max_abs_error=1.242495689668388e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_coverage:beauty",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.0):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.938893903907228e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.0):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.938893903907228e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.2):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.119968255444917e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.2):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=1.1503385050071202e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.4):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.163336342344337e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.4):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=2.7755575615628914e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.6):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.122502256758253e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.6):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=7.48099499014998e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.8):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=9.410874857174178e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_CBT', 0.8):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=7.39425881635114e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.0):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.0489656018797255e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.0):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=8.651933336434325e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.2):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.2):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.179952383167375e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.4):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.4):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.711211447685272e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.6):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=5.171644362755856e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.6):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=5.117434254131581e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.8):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=8.023096076392733e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('beauty', 'early_sd', 0.8):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.461844948013606e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_coverage:sports",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.0):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=2.3310346708438345e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.0):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=2.7755575615628914e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.2):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=5.4752209710517974e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.2):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=4.4885969940899884e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.4):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=9.085614205428527e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.4):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.158268339717665e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.6):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.2959746043559335e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.6):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.8):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.223320470066795e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_CBT', 0.8):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=5.5185890579512176e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.0):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.9651164376299768e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.0):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=4.163336342344337e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.2):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=5.708324438136181e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.2):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=4.406604204795772e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.4):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=9.25366554216378e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.4):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=4.163336342344337e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.6):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=5.616167253474913e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.6):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=5.182486384480711e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.8):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.756760527662273e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('sports', 'early_sd', 0.8):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=5.4752209710517974e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_coverage:toys",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.0):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.0581813203458523e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.0):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=2.8189256484623115e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.2):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.938893903907228e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.2):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=7.112366251504909e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.4):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=9.215718466126788e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.4):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.245004513516506e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.6):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.122502256758253e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.6):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=1.2652639352905837e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.8):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.0148132334464322e-16; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_CBT', 0.8):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.591949208711867e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.0):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.890104806145381e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.0):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=2.7755575615628914e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.2):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.2):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=1.235990476633475e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.4):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.7488055154865094e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.4):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=5.811323644522304e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.6):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=1.973247953923618e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.6):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=9.71445146547012e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.8):ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=7.090682208055199e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_summary:('toys', 'early_sd', 0.8):recall10",
+      "status": "PASS",
+      "details": "max_abs_error=6.028164079019405e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3b_target_groups_270_rows",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3b_18_empty_masked_groups_valid",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3c_three_seeds",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3c_seed_difference",
+      "status": "PASS",
+      "details": "max_abs_error=9.974659986866641e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3c_mean_and_sd",
+      "status": "PASS",
+      "details": "max_abs_error=4.85722573273506e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_ten_method_seed_rows",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "G3d_summary:uasf_non_harmful:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=6.938893903907228e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_summary:uasf_non_harmful:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=4.6674903525500966e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_summary:uasf_non_harmful:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=1.2793585635328952e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_summary:uasf_original:val_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=2.7755575615628914e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_summary:uasf_original:test_ndcg10",
+      "status": "PASS",
+      "details": "max_abs_error=3.469446951953614e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_summary:uasf_original:test_recall10",
+      "status": "PASS",
+      "details": "max_abs_error=4.336808689942018e-17; tolerance=1e-12"
+    },
+    {
+      "check": "G3d_variant_minus_ungated_estimate",
+      "status": "PASS",
+      "details": "max_abs_error=3.003240017784847e-17; tolerance=1e-12"
+    },
+    {
+      "check": "Single_source_270_cases",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "Single_source_90_three_seed_groups",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "S35_text_rounding_Beauty",
+      "status": "PASS",
+      "details": "0.5808195878885705"
+    },
+    {
+      "check": "S35_text_rounding_Toys",
+      "status": "PASS",
+      "details": "0.5090293124688904"
+    },
+    {
+      "check": "K4_unique_same_seed_ID_references",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check": "K4_descriptive_42_43_44",
+      "status": "PASS",
+      "details": ""
+    }
+  ],
+  "scope": "Data only; no manuscript/PDF/figure/README edits; paired CIs outside G2 retained, not newly recomputed",
+  "undefined_metric_policy": "The 18 empty masked-target groups at rate 0 retain blank metrics; never filled with zero"
+}

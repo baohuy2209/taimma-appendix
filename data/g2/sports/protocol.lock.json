@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "package": "g2",
+  "dataset": "sports",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "methods": [
+    "all_fixed",
+    "group_subset",
+    "independent_ID",
+    "early_no_sd",
+    "id_plus_meta",
+    "early_plus_meta",
+    "uasf"
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.13.0+cu130",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0"
+  },
+  "s2_status": {
+    "package": "g2",
+    "dataset": "sports",
+    "label_choice": "CE",
+    "decision": "GO",
+    "s3_eligible": true,
+    "test_used": false,
+    "qualifying_sources": [
+      "category",
+      "brand",
+      "title"
+    ],
+    "regimes": {
+      "category": "contextual",
+      "brand": "contextual",
+      "title": "contextual"
+    }
+  },
+  "config_sha256": "e9ea6c5186b22ca22154c4d5c311cc7d00b300f4974e9b4b614701a0b8a37064"
+}

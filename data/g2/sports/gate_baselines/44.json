@@ -1,0 +1,17 @@
+{
+  "global_subset": "CBT",
+  "groups": {
+    "0": "CBT",
+    "1": "CBT",
+    "2": "CBT",
+    "3": "CBT",
+    "4": "CBT",
+    "5": "CBT",
+    "6": "ID",
+    "7": "CBT",
+    "8": "CB",
+    "9": "CBT"
+  },
+  "test_used": false,
+  "selection_rule": "argmax mean val NDCG@10 with LABELS_ORDER tie-break"
+}

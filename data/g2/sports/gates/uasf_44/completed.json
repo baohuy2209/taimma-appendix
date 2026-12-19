@@ -1,0 +1,11 @@
+{
+  "seed": 44,
+  "attempt": "attempt_001",
+  "best_epoch": 7,
+  "val_ndcg_10": 0.03549915869928737,
+  "artifacts": {
+    "attempt_001/gate_epochs.csv": "246feaea8915c9c26a3a05d2af2eacdfb9d91b1b6a6b44b55db63b39c2cd87eb",
+    "attempt_001/per_user_val.csv": "4fa66d89c21984e7068275ee076224585f2cee280ed51b6db70cf5c5be5d64dd",
+    "attempt_001/gate.pt": "020a4aaeb830df1d01d76d2831975acc94d58118e9c72639945cb223ae990e23"
+  }
+}

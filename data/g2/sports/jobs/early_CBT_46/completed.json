@@ -1,0 +1,28 @@
+{
+  "job": "early_CBT_46",
+  "adopted_from": null,
+  "spec": {
+    "kind": "early",
+    "seed": 46,
+    "sources": [
+      "category",
+      "brand",
+      "title"
+    ],
+    "embedding_dim": 64,
+    "max_seq_len": 50,
+    "dropout": 0.2,
+    "source_dropout": 0.0,
+    "all_off_probability": 0.0,
+    "source_dropout_mode": "sample",
+    "freeze_id": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  },
+  "fingerprint": "185ceab4d5cd93df1a229b3dab113c686a5ddda091c0c8ee0779aec4f440e153",
+  "checkpoint": "attempt_001/checkpoint.pt",
+  "checkpoint_sha256": "b74a2af5e4e078f713e391175883ab3b6544aeae917fba7570fe6a8c68d0d9e7",
+  "val_ndcg_10": 0.03812434625465557,
+  "best_epoch": 30,
+  "test_status": "NOT_OPENED"
+}

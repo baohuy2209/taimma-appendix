@@ -1,0 +1,24 @@
+{
+  "job": "id_45",
+  "adopted_from": null,
+  "spec": {
+    "kind": "id",
+    "seed": 45,
+    "sources": [],
+    "embedding_dim": 64,
+    "max_seq_len": 50,
+    "dropout": 0.2,
+    "source_dropout": 0.0,
+    "all_off_probability": 0.0,
+    "source_dropout_mode": "sample",
+    "freeze_id": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  },
+  "fingerprint": "09db955f44a5efc017a330ca7cabeea038884f991ab56c5228219e5b0a1e2323",
+  "checkpoint": "attempt_001/checkpoint.pt",
+  "checkpoint_sha256": "f78738ef5055992bd48caf690b553f5d55bd32c482e7ce88a765305504dd98f6",
+  "val_ndcg_10": 0.03416902437828181,
+  "best_epoch": 8,
+  "test_status": "NOT_OPENED"
+}

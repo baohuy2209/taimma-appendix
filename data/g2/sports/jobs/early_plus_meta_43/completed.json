@@ -1,0 +1,28 @@
+{
+  "job": "early_plus_meta_43",
+  "adopted_from": null,
+  "spec": {
+    "kind": "early",
+    "seed": 43,
+    "sources": [
+      "category",
+      "brand",
+      "title"
+    ],
+    "embedding_dim": 64,
+    "max_seq_len": 50,
+    "dropout": 0.2,
+    "source_dropout": 0.0,
+    "all_off_probability": 0.0,
+    "source_dropout_mode": "sample",
+    "freeze_id": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  },
+  "fingerprint": "0acfff79abae1ae7ee6ab96416bb49778ef33bc62a9c2aa344ca444391159dee",
+  "checkpoint": "attempt_001/checkpoint.pt",
+  "checkpoint_sha256": "c60ab0155d0852fe9d6530709997fc10458443594706cae97f1e64bc6587e377",
+  "val_ndcg_10": 0.04413213576579943,
+  "best_epoch": 29,
+  "test_status": "NOT_OPENED"
+}

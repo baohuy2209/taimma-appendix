@@ -1,0 +1,24 @@
+{
+  "job": "id_42",
+  "adopted_from": "/home/ubuntu/projects/uasf-seqrec/runs/memo0711_v3/sports/jobs/id_42",
+  "spec": {
+    "kind": "id",
+    "seed": 42,
+    "sources": [],
+    "embedding_dim": 64,
+    "max_seq_len": 50,
+    "dropout": 0.2,
+    "source_dropout": 0.0,
+    "all_off_probability": 0.0,
+    "source_dropout_mode": "sample",
+    "freeze_id": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  },
+  "fingerprint": "babe46e6618b293e274d2c42b8ebcbe803626516bbdbf83e1358c5d3e1f94bb5",
+  "checkpoint": "adopted_001/checkpoint.pt",
+  "checkpoint_sha256": "b1394a044e9225a71c5a25e39ad9f336aee5b1e4d9513f35670137c34db2c04d",
+  "val_ndcg_10": 0.03374885563025656,
+  "best_epoch": 11,
+  "test_status": "NOT_OPENED"
+}

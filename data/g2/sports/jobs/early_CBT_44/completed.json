@@ -1,0 +1,28 @@
+{
+  "job": "early_CBT_44",
+  "adopted_from": "/home/ubuntu/projects/uasf-seqrec/runs/memo0711_v3/sports/jobs/early_CBT_44",
+  "spec": {
+    "kind": "early",
+    "seed": 44,
+    "sources": [
+      "category",
+      "brand",
+      "title"
+    ],
+    "embedding_dim": 64,
+    "max_seq_len": 50,
+    "dropout": 0.2,
+    "source_dropout": 0.0,
+    "all_off_probability": 0.0,
+    "source_dropout_mode": "sample",
+    "freeze_id": true,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0
+  },
+  "fingerprint": "e3b731ab71a0975951bd8b972e57593170330c691d8982213f3391792b1e1a80",
+  "checkpoint": "adopted_001/checkpoint.pt",
+  "checkpoint_sha256": "0f02cc4c4d8190396bcb02abf6f31bd35bb4b88fa05760c3d1c2edaa1d48cf0d",
+  "val_ndcg_10": 0.03844431482569381,
+  "best_epoch": 30,
+  "test_status": "NOT_OPENED"
+}

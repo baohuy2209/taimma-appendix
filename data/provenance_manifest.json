@@ -854,5 +854,605 @@
   "corrected_p/test_family_comparisons_corrected.csv": {
     "sha256": "a9a102acd6a3de07d3fcd8aad3453effb8e40a55c93f425988f39f093b8ac20d",
     "path": "D:\\Downloads\\camera_ready_20261212-20261216T170419Z-1-002\\camera_ready_20261212\\corrected_p\\test_family_comparisons_corrected.csv"
+  },
+  "g1/model_by_seed_all_datasets.csv": {
+    "sha256": "0d24f78a93bf3467a0b0db0168290eecaba3e423cb37582d39853552d8db27eb",
+    "path": "g1/model_by_seed_all_datasets.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g1/beauty/release/model_by_seed.csv",
+      "g1/sports/release/model_by_seed.csv",
+      "g1/toys/release/model_by_seed.csv"
+    ],
+    "description": "27 global-temporal model-seed rows; do not pool with original-split results"
+  },
+  "g2_seed_metrics_available.csv": {
+    "sha256": "e194e2e0fa0720bf69611b43d7b31bdcc7275668a77d80cc85f71ef19da2abf4",
+    "path": "g2_seed_metrics_available.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "validated_frozen_checkpoint_recovery",
+      "original G2 per-user test CSVs"
+    ],
+    "description": "Complete 35 rows; 25 original and 10 frozen-checkpoint replay rows"
+  },
+  "g2_seed_metrics_from_saved_ranks.csv": {
+    "sha256": "d6e7cfba687e81ad3005f0126627d304a276cff8b8cf201a8396dce7e049f72e",
+    "path": "g2_seed_metrics_from_saved_ranks.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "validated_frozen_checkpoint_recovery",
+      "original G2 per-user test CSVs"
+    ],
+    "description": "Complete 35 rows; 25 original and 10 frozen-checkpoint replay rows"
+  },
+  "g2/sports/release/seed_metrics_by_seed.csv": {
+    "sha256": "c2027a54528273fb0f32985a50f4898aebba1fe9d150f0e915cf2235fbc099e6",
+    "path": "g2/sports/release/seed_metrics_by_seed.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "validated_frozen_checkpoint_recovery"
+    ],
+    "description": "Canonical G2 seven-method, five-seed metrics"
+  },
+  "g2/sports/release/seed_matrix_ndcg10.csv": {
+    "sha256": "c2819d941fd9c311388c298484b95b13d6c1ccc0732f7e160f2c29a7a1c725e7",
+    "path": "g2/sports/release/seed_matrix_ndcg10.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g2/sports/release/seed_metrics_by_seed.csv"
+    ],
+    "description": "Full-precision 7x5 matrix for manual appendix update"
+  },
+  "g2/sports/release/seed_matrix_recall10.csv": {
+    "sha256": "a1690b49ba586de953a4bd90184eb4894cfd8281eeb05cc8b666f705994f99aa",
+    "path": "g2/sports/release/seed_matrix_recall10.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g2/sports/release/seed_metrics_by_seed.csv"
+    ],
+    "description": "Full-precision 7x5 matrix for manual appendix update"
+  },
+  "g2_seed_metrics_provenance.csv": {
+    "sha256": "3ae362e4f89be71a9d7bc0f36f436a215fa061d04e9b7cf671f03cd289a40ba4",
+    "path": "g2_seed_metrics_provenance.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "original G2 freeze.json",
+      "validated recovery rank CSV checksums"
+    ],
+    "description": "Distinguishes 25 original rows from 10 CPU replay rows; raw ranks stay outside lightweight repository"
+  },
+  "g2/sports/release/seed_recovery_validation.csv": {
+    "sha256": "910bed3c6bb08bdcf01e4f17989e06a1261a76e1e0097952a8ec043100e8f09b",
+    "path": "g2/sports/release/seed_recovery_validation.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "original G2 summaries and paired comparisons",
+      "validated replay"
+    ],
+    "description": "46 original-aggregate comparisons; tolerance 1e-12"
+  },
+  "g2/sports/release/seed_recovery_status.json": {
+    "sha256": "a64342443e8b3618b32263c7f8ca69b075686787c483e5cbf99804c0603dc0bf",
+    "path": "g2/sports/release/seed_recovery_status.json",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "validated frozen-checkpoint replay evidence"
+    ],
+    "description": "New recovery status; does not overwrite original release completion metadata"
+  },
+  "g2/sports/protocol.lock.json": {
+    "sha256": "e481575f4d1be2b4235d75fb724a3c235d8fd121eb3e3ef1f5b827564a935c64",
+    "path": "g2/sports/protocol.lock.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/protocol.lock.json",
+        "sha256": "e481575f4d1be2b4235d75fb724a3c235d8fd121eb3e3ef1f5b827564a935c64"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/freeze.json": {
+    "sha256": "d4b34d88a752d294d9d4ecd7d458ef5e6070e5e87db61513ecd2b01920b03740",
+    "path": "g2/sports/freeze.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/freeze.json",
+        "sha256": "d4b34d88a752d294d9d4ecd7d458ef5e6070e5e87db61513ecd2b01920b03740"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/groups.json": {
+    "sha256": "8cf142a5893afcc3b07bff31e8b7f0ac8efe77e8b9bd952cb535f5df31ce8fdf",
+    "path": "g2/sports/groups.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/groups.json",
+        "sha256": "8cf142a5893afcc3b07bff31e8b7f0ac8efe77e8b9bd952cb535f5df31ce8fdf"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/release/release_complete.json": {
+    "sha256": "d5ffd034823593028ce34f74db1c0e681e8aa9520acef1cbf04d1d679fc7ed15",
+    "path": "g2/sports/release/release_complete.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/release/release_complete.json",
+        "sha256": "d5ffd034823593028ce34f74db1c0e681e8aa9520acef1cbf04d1d679fc7ed15"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_42/completed.json": {
+    "sha256": "8f6f86562ede5ecaaaca5709d680f96de552ff19626864ec94a986265888564e",
+    "path": "g2/sports/jobs/id_42/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_42/completed.json",
+        "sha256": "8f6f86562ede5ecaaaca5709d680f96de552ff19626864ec94a986265888564e"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_CBT_42/completed.json": {
+    "sha256": "372a782d34b3a1d282b1d7d8c1eeb80c5fe1ecbfdc06a00b63f31e6d49bb5fec",
+    "path": "g2/sports/jobs/early_CBT_42/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_CBT_42/completed.json",
+        "sha256": "372a782d34b3a1d282b1d7d8c1eeb80c5fe1ecbfdc06a00b63f31e6d49bb5fec"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_plus_meta_42/completed.json": {
+    "sha256": "f9a59478f03f103fc961ca0fee7e0c4b08a61c671bcdd48ef867ca3a200bbe20",
+    "path": "g2/sports/jobs/id_plus_meta_42/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_plus_meta_42/completed.json",
+        "sha256": "f9a59478f03f103fc961ca0fee7e0c4b08a61c671bcdd48ef867ca3a200bbe20"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_plus_meta_42/completed.json": {
+    "sha256": "11899c5e2100e3eedc2f17756572f165f51af663f67913b588185637dcf168a4",
+    "path": "g2/sports/jobs/early_plus_meta_42/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_plus_meta_42/completed.json",
+        "sha256": "11899c5e2100e3eedc2f17756572f165f51af663f67913b588185637dcf168a4"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gates/uasf_42/completed.json": {
+    "sha256": "84fbb9629da21c6a801d26dca8e9e7069f57dab01547aa8c813894d042c4cb59",
+    "path": "g2/sports/gates/uasf_42/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gates/uasf_42/completed.json",
+        "sha256": "84fbb9629da21c6a801d26dca8e9e7069f57dab01547aa8c813894d042c4cb59"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gate_baselines/43.json": {
+    "sha256": "6ec8089090c14a7cfebc32fb0bc98d6ec8fd3fa76c9eea168ec3792b48801282",
+    "path": "g2/sports/gate_baselines/43.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gate_baselines/43.json",
+        "sha256": "6ec8089090c14a7cfebc32fb0bc98d6ec8fd3fa76c9eea168ec3792b48801282"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_43/completed.json": {
+    "sha256": "c7e961ec3ab7e6dd4790d5c2c97ec8679bc4e2d71b46edc48d6475c2bbc5c702",
+    "path": "g2/sports/jobs/id_43/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_43/completed.json",
+        "sha256": "c7e961ec3ab7e6dd4790d5c2c97ec8679bc4e2d71b46edc48d6475c2bbc5c702"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_CBT_43/completed.json": {
+    "sha256": "57a2970e1ea29c15352ad0c14071a183178c36d2ca91a1c6d0cfb7f2bcaf8bf3",
+    "path": "g2/sports/jobs/early_CBT_43/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_CBT_43/completed.json",
+        "sha256": "57a2970e1ea29c15352ad0c14071a183178c36d2ca91a1c6d0cfb7f2bcaf8bf3"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_plus_meta_43/completed.json": {
+    "sha256": "4ecc0d4e02e5ad100823a776173b22bbb1efa15f208a29ead1fe8236c044cba2",
+    "path": "g2/sports/jobs/id_plus_meta_43/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_plus_meta_43/completed.json",
+        "sha256": "4ecc0d4e02e5ad100823a776173b22bbb1efa15f208a29ead1fe8236c044cba2"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_plus_meta_43/completed.json": {
+    "sha256": "b929e7369f82bb4103cc413ae95b4f2ae116a74c521b2295d8ba3942b37d23a5",
+    "path": "g2/sports/jobs/early_plus_meta_43/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_plus_meta_43/completed.json",
+        "sha256": "b929e7369f82bb4103cc413ae95b4f2ae116a74c521b2295d8ba3942b37d23a5"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gates/uasf_43/completed.json": {
+    "sha256": "dc74bd9fae127d2b44c10ddb5f7a4ea72cc8c3e0bf4f8b1625ab600003a6f96e",
+    "path": "g2/sports/gates/uasf_43/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gates/uasf_43/completed.json",
+        "sha256": "dc74bd9fae127d2b44c10ddb5f7a4ea72cc8c3e0bf4f8b1625ab600003a6f96e"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gate_baselines/44.json": {
+    "sha256": "c28e91af2116c492d59e1e225a9bed9c55418a403ff479cbb763e9d02a038ba2",
+    "path": "g2/sports/gate_baselines/44.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gate_baselines/44.json",
+        "sha256": "c28e91af2116c492d59e1e225a9bed9c55418a403ff479cbb763e9d02a038ba2"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_44/completed.json": {
+    "sha256": "24c3603cc78296320c6df5900da068eeddcb35ebee6f2783d674e5c253d664cc",
+    "path": "g2/sports/jobs/id_44/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_44/completed.json",
+        "sha256": "24c3603cc78296320c6df5900da068eeddcb35ebee6f2783d674e5c253d664cc"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_CBT_44/completed.json": {
+    "sha256": "b3e119617c5cc02e7ff7f11dadd7d796c20442c4254409db2bbb5d5396397efe",
+    "path": "g2/sports/jobs/early_CBT_44/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_CBT_44/completed.json",
+        "sha256": "b3e119617c5cc02e7ff7f11dadd7d796c20442c4254409db2bbb5d5396397efe"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_plus_meta_44/completed.json": {
+    "sha256": "6448deb964c4a4f698ef9d992a6e1649c45232e50080599d184a4ebccbde6a0b",
+    "path": "g2/sports/jobs/id_plus_meta_44/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_plus_meta_44/completed.json",
+        "sha256": "6448deb964c4a4f698ef9d992a6e1649c45232e50080599d184a4ebccbde6a0b"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_plus_meta_44/completed.json": {
+    "sha256": "b865ce4dfd561079b9e45de73a25d36b0551e87fb2baea8352aa80366044a058",
+    "path": "g2/sports/jobs/early_plus_meta_44/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_plus_meta_44/completed.json",
+        "sha256": "b865ce4dfd561079b9e45de73a25d36b0551e87fb2baea8352aa80366044a058"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gates/uasf_44/completed.json": {
+    "sha256": "6d5d611fa368178f8ff468c110b4dc9ed90fc875b89fb31ca22eccc1ebe25f1e",
+    "path": "g2/sports/gates/uasf_44/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gates/uasf_44/completed.json",
+        "sha256": "6d5d611fa368178f8ff468c110b4dc9ed90fc875b89fb31ca22eccc1ebe25f1e"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gate_baselines/45.json": {
+    "sha256": "288cafee2c14b61d629472da1b8aa005ab707b32b0e315f0f6782fc260780b4a",
+    "path": "g2/sports/gate_baselines/45.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gate_baselines/45.json",
+        "sha256": "288cafee2c14b61d629472da1b8aa005ab707b32b0e315f0f6782fc260780b4a"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_sd_45/completed.json": {
+    "sha256": "2f7ca248e4cee0bcb62a381381d1792a9e1926ae08dbbb934ed8eb8114027404",
+    "path": "g2/sports/jobs/early_sd_45/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_sd_45/completed.json",
+        "sha256": "2f7ca248e4cee0bcb62a381381d1792a9e1926ae08dbbb934ed8eb8114027404"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_45/completed.json": {
+    "sha256": "d64a12213661225f12dd34e93c04dc5fba4a6aba711ca442e2842c4f923f4a18",
+    "path": "g2/sports/jobs/id_45/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_45/completed.json",
+        "sha256": "d64a12213661225f12dd34e93c04dc5fba4a6aba711ca442e2842c4f923f4a18"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_CBT_45/completed.json": {
+    "sha256": "3ee56fb38c1093d122e2900d972dcfa659f7b1e1dad952e6b72fa16c6c66068f",
+    "path": "g2/sports/jobs/early_CBT_45/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_CBT_45/completed.json",
+        "sha256": "3ee56fb38c1093d122e2900d972dcfa659f7b1e1dad952e6b72fa16c6c66068f"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_plus_meta_45/completed.json": {
+    "sha256": "542b16eb130081a41b8b52ffb7141a60699adcf7d34e1b3fd06a6eaeb8030db9",
+    "path": "g2/sports/jobs/id_plus_meta_45/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_plus_meta_45/completed.json",
+        "sha256": "542b16eb130081a41b8b52ffb7141a60699adcf7d34e1b3fd06a6eaeb8030db9"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_plus_meta_45/completed.json": {
+    "sha256": "a3a5cac87d58c8d0fce0758828f3eeae66680ee6bb80e7ff7aba30e60657a300",
+    "path": "g2/sports/jobs/early_plus_meta_45/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_plus_meta_45/completed.json",
+        "sha256": "a3a5cac87d58c8d0fce0758828f3eeae66680ee6bb80e7ff7aba30e60657a300"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gates/uasf_45/completed.json": {
+    "sha256": "bd7a893e64b1e65401e97a620e31fc8170fd13344a3259952a122e806acc5fc2",
+    "path": "g2/sports/gates/uasf_45/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gates/uasf_45/completed.json",
+        "sha256": "bd7a893e64b1e65401e97a620e31fc8170fd13344a3259952a122e806acc5fc2"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gate_baselines/46.json": {
+    "sha256": "f3a87fb6aec00ccad27bcb69569a2e48bca536ff599910a9e830ef11fef3d0a4",
+    "path": "g2/sports/gate_baselines/46.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gate_baselines/46.json",
+        "sha256": "f3a87fb6aec00ccad27bcb69569a2e48bca536ff599910a9e830ef11fef3d0a4"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_sd_46/completed.json": {
+    "sha256": "dc9ec96eeac79d26f85bcf40f252c9f4e53fe8edb347d44cc2e3c2e8b7a886ff",
+    "path": "g2/sports/jobs/early_sd_46/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_sd_46/completed.json",
+        "sha256": "dc9ec96eeac79d26f85bcf40f252c9f4e53fe8edb347d44cc2e3c2e8b7a886ff"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_46/completed.json": {
+    "sha256": "ddac91b69663956d93f3aa8f86308b342efaf4564cf5081fb522f457b1fd5b24",
+    "path": "g2/sports/jobs/id_46/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_46/completed.json",
+        "sha256": "ddac91b69663956d93f3aa8f86308b342efaf4564cf5081fb522f457b1fd5b24"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_CBT_46/completed.json": {
+    "sha256": "ca1f8d96117e9a3e9f533069854f32c7514b2acf439c8ef26506254075c0a33d",
+    "path": "g2/sports/jobs/early_CBT_46/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_CBT_46/completed.json",
+        "sha256": "ca1f8d96117e9a3e9f533069854f32c7514b2acf439c8ef26506254075c0a33d"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/id_plus_meta_46/completed.json": {
+    "sha256": "f4c35722da47e1b04a665643d9691288fde514d41ab0709592950b918a039a61",
+    "path": "g2/sports/jobs/id_plus_meta_46/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/id_plus_meta_46/completed.json",
+        "sha256": "f4c35722da47e1b04a665643d9691288fde514d41ab0709592950b918a039a61"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/jobs/early_plus_meta_46/completed.json": {
+    "sha256": "50984b38cb5ffa67dc059a89afb4592f9b7ef4d653675049d7378cfc1078a378",
+    "path": "g2/sports/jobs/early_plus_meta_46/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/jobs/early_plus_meta_46/completed.json",
+        "sha256": "50984b38cb5ffa67dc059a89afb4592f9b7ef4d653675049d7378cfc1078a378"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g2/sports/gates/uasf_46/completed.json": {
+    "sha256": "776aa367dc1eb2efe4a6633c333ffa1d83bf94024a65f04b6e79a82d52b53cc4",
+    "path": "g2/sports/gates/uasf_46/completed.json",
+    "origin": "original_archive_copy",
+    "source_inputs": [
+      {
+        "archive_relative_path": "g2/sports/gates/uasf_46/completed.json",
+        "sha256": "776aa367dc1eb2efe4a6633c333ffa1d83bf94024a65f04b6e79a82d52b53cc4"
+      }
+    ],
+    "description": "Unmodified original G2 frozen provenance record"
+  },
+  "g3b/joint_missingness_by_seed_all_datasets.csv": {
+    "sha256": "9170b40024e5bc215062b1a55603a5a0a3b93479ef4ec0e4de1963c4abe309ac",
+    "path": "g3b/joint_missingness_by_seed_all_datasets.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g3b/beauty/joint_missingness_by_seed.csv",
+      "g3b/sports/joint_missingness_by_seed.csv",
+      "g3b/toys/joint_missingness_by_seed.csv"
+    ],
+    "description": "90 original-split joint-masking cases"
+  },
+  "g3b/joint_missingness_summary_all_datasets.csv": {
+    "sha256": "007ecc4f911cf58ca31cdebf97ca692fd2c4269407d59a3db1f7c0eb0c827494",
+    "path": "g3b/joint_missingness_summary_all_datasets.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g3b/beauty/joint_missingness_summary.csv",
+      "g3b/sports/joint_missingness_summary.csv",
+      "g3b/toys/joint_missingness_summary.csv"
+    ],
+    "description": "30 joint-masking aggregate rows"
+  },
+  "g3b/target_group_summary.csv": {
+    "sha256": "e47385ed6f084c6f921fec3864d5b622972fe858edfc0f2daff300b5822399ab",
+    "path": "g3b/target_group_summary.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g3b_target_groups_by_seed.csv"
+    ],
+    "description": "Per-target-group mean and sample SD across seeds; empty groups remain undefined"
+  },
+  "g3b/table_s34_target_group_summary.csv": {
+    "sha256": "4d1893e6f296210697079717f20fcd45fa68ca113e2e72078aa7e1c6978e58fe",
+    "path": "g3b/table_s34_target_group_summary.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "g3b_target_groups_by_seed.csv"
+    ],
+    "description": "Table S34 ready: 48 long-format rows =24 masked/unmasked pairs"
+  },
+  "single_source_masking_summary.csv": {
+    "sha256": "80149f298bd61d769d55d4384a4d5222e3ac2bb751bd58a79a7fc0380045f253",
+    "path": "single_source_masking_summary.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "single_source_masking_original.csv",
+      "id_reference.csv"
+    ],
+    "description": "90 summaries; ratios of model mean to ID mean, not paired tests"
+  },
+  "table_s35_single_source_masking_80pct.csv": {
+    "sha256": "38e1bd024fb9378019340e89b412e77d92269a06508b0fe6f43d7d2c2221dfbe",
+    "path": "table_s35_single_source_masking_80pct.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "single_source_masking_original.csv",
+      "id_reference.csv"
+    ],
+    "description": "12 full-precision rows for Table S35; no inferential CI implied"
+  },
+  "k4/beauty/release/k4_all_seed_metrics.csv": {
+    "sha256": "5aa023baace709df7db435a6c337cdcc33b721b407544a5885286f29e6a7d23f",
+    "path": "k4/beauty/release/k4_all_seed_metrics.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "k4/beauty/protocol.lock.json",
+      "k4/beauty/release/k4_extra_seeds_summary.csv",
+      "g3a/marginal_effects_by_seed.csv",
+      "current appendix K4 version-provenance disclosure"
+    ],
+    "description": "Three descriptive seeds with separate origins/revisions; no pooled same-version claim"
+  },
+  "data_coverage_20261219.csv": {
+    "sha256": "5a8785836f7fe168bb61adcdd18c61f2b64e8334c7a7540d961206bfe2319bb6",
+    "path": "data_coverage_20261219.csv",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "current repository data",
+      "validated G2 recovery"
+    ],
+    "description": "Coverage by analysis; counts describe evidence rows, not independent samples"
+  },
+  "data_update_validation_20261219.json": {
+    "sha256": "02cdc42a4c9eeb1e5ecfc3ad6bb965536b3e8f34d5fd1e9adb8014e4c18c29ee",
+    "path": "data_update_validation_20261219.json",
+    "origin": "derived_from_verified_data",
+    "source_inputs": [
+      "repository data",
+      "original archives",
+      "G2 replay validation"
+    ],
+    "description": "Data-only consistency checks; not a new training or statistical analysis"
   }
 }

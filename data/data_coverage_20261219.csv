@@ -1,0 +1,13 @@
+analysis,expected_rows,observed_rows,protocol,status
+G1,27,27,global_temporal,COMPLETE
+G2,35,35,original_sports,COMPLETE_WITH_VALIDATED_REPLAY
+G3a seed effects,108,108,original,COMPLETE
+G3a CI,36,36,original,COMPLETE
+G3b cases,90,90,original,COMPLETE
+G3b target groups,270,270,original,COMPLETE_WITH_DEFINED_EMPTY_GROUPS
+G3c,3,3,original_sports,COMPLETE
+G3d gate metrics,10,10,original_beauty,COMPLETE
+Single-source cases,270,270,original,COMPLETE
+S34 group summaries,48,24,original,COMPLETE
+S35 ratios,12,12,original,COMPLETE
+K4,3,3,original_beauty,COMPLETE_DESCRIPTIVE_MIXED_REVISIONS

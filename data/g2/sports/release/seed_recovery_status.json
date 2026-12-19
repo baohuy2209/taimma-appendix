@@ -1,0 +1,26 @@
+{
+  "status": "RECOVERY_VALIDATED",
+  "n_methods": 7,
+  "n_seeds": 5,
+  "n_method_seed_cells": 35,
+  "recovered_cells": 10,
+  "original_retained_cells": 25,
+  "n_users_per_seed": 35598,
+  "checks_passed": 46,
+  "checks_total": 46,
+  "tolerance": 1e-12,
+  "max_abs_error": 9.698188432882837e-17,
+  "replay_environment": {
+    "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+    "torch": "2.13.0+cpu",
+    "numpy": "2.4.6",
+    "pandas": "3.0.1",
+    "device": "cpu",
+    "threads": 4
+  },
+  "source_code_config_checks_passed": 15,
+  "frozen_input_file_checks_passed": 253,
+  "original_release_checksum_checks_passed": 28,
+  "original_and_replay_environments_identical": false,
+  "training_rerun": false
+}
